@@ -1,0 +1,1 @@
+This android application was developed in very short time span. Working on the enhancements.
